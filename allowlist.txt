@@ -22,5 +22,4 @@
 @@||app-measurement.com^ # Added via Discord by seth on 2026-11-01T15:53:29.324000+00:00
 @@||measurement.com^ # Added via Discord by seth on 2026-11-01T16:00:54.056000+00:00
 @@||servertag.nespresso.com^ # Added via Discord by seth on 2026-11-17T00:17:01.476000+00:00
-@@||us.nextlgsdp.com^ # Added via Discord by seth on 2026-12-30T01:19:44.210000+00:00
 @@||us.nextlgsdp.com^$client=10.0.10.157
